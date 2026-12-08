@@ -1,0 +1,51 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://marketplace.visualstudio.com/items?itemName=pomdtr.excalidraw-editor",
+  "elements": [
+    {
+      "id": "5pebMr8SPVB58Qx0henqQ",
+      "type": "text",
+      "x": 364,
+      "y": 163,
+      "width": 1003,
+      "height": 75,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "a0",
+      "roundness": null,
+      "seed": 1347550795,
+      "version": 191,
+      "versionNonce": 2046324005,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1796746405556,
+      "link": null,
+      "locked": false,
+      "text": "We define a THRESHOLD value(ex: 0.75)\n- All the documents which have similarity_score >= THRESHOLD they will be returned back as response\n- No \"K\" has to be send as parameter in this case",
+      "fontSize": 20,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "We define a THRESHOLD value(ex: 0.75)\n- All the documents which have similarity_score >= THRESHOLD they will be returned back as response\n- No \"K\" has to be send as parameter in this case",
+      "autoResize": true,
+      "lineHeight": 1.25
+    }
+  ],
+  "appState": {
+    "gridSize": 20,
+    "gridStep": 5,
+    "gridModeEnabled": false,
+    "viewBackgroundColor": "#ffffff"
+  },
+  "files": {}
+}
